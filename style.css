@@ -704,6 +704,34 @@ body:not(.theme-fade) {
   margin-right: auto;
 }
 
+.portfolio-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  padding: 5px 7px 5px 5px;
+  border-radius: 999px;
+  color: var(--surface);
+  background: transparent;
+  cursor: pointer;
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.portfolio-switch:hover { background: var(--card-bg); }
+.portfolio-switch:active { transform: scale(.97); }
+.portfolio-switch-track { width: 34px; height: 19px; display: inline-flex; align-items: center; padding: 2px; border-radius: 99px; background: var(--accent); flex: 0 0 auto; }
+.portfolio-switch-thumb { display: block; width: 15px; height: 15px; border-radius: 50%; background: #fff; box-shadow: 0 1px 5px #0005; transform: translateX(0); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
+.portfolio-switch.is-unscene .portfolio-switch-thumb { transform: translateX(15px); }
+.portfolio-switch-name { opacity: .52; transition: opacity .22s ease, color .22s ease; }
+.portfolio-switch-name.is-active { opacity: 1; color: var(--surface); }
+.portfolio-switch.is-switching .portfolio-switch-thumb { transform: translateX(15px) scale(1.08); }
+.portfolio-switch.is-unscene.is-switching .portfolio-switch-thumb { transform: translateX(0) scale(1.08); }
+
 .nav-logo-img {
   height: 35px;
   width: auto;
@@ -2572,6 +2600,11 @@ footer {
   .nav-logo-sep {
     display: none;
   }
+
+  .portfolio-switch { font-size: 13px; gap: 6px; }
+  .portfolio-switch-track { width: 30px; height: 17px; }
+  .portfolio-switch-thumb { width: 13px; height: 13px; }
+  .portfolio-switch.is-unscene .portfolio-switch-thumb { transform: translateX(13px); }
 
   .nav-cta {
     display: none;

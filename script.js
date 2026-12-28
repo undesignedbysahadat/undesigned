@@ -5,6 +5,22 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  document.querySelectorAll('.portfolio-switch').forEach(toggle => {
+    const switchPage = () => {
+      if (toggle.classList.contains('is-switching')) return;
+      toggle.classList.add('is-switching');
+      toggle.setAttribute('aria-busy', 'true');
+      window.setTimeout(() => { window.location.href = toggle.dataset.target; }, 180);
+    };
+    toggle.addEventListener('click', switchPage);
+    toggle.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        switchPage();
+      }
+    });
+  });
+
   // ── EmailJS init ──
   if (typeof emailjs !== 'undefined') {
     emailjs.init("-XJxZKIcbvResZydf");
