@@ -426,8 +426,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  loadFeaturedProjects();
-
   async function loadAllProjects() {
     const grid = document.getElementById('allProjectsGrid');
     if (!grid) return;
@@ -466,7 +464,25 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  loadAllProjects();
+  Promise.all([loadFeaturedProjects(), loadAllProjects(), document.fonts.ready]).then(() => {
+    if (!window.location.hash) return;
+
+    let target;
+    try {
+      target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    } catch {
+      return;
+    }
+    if (!target) return;
+
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        const navH = navbar ? navbar.offsetHeight : 0;
+        const top = target.getBoundingClientRect().top + window.scrollY - navH - 16;
+        window.scrollTo({ top, behavior: 'auto' });
+      });
+    });
+  });
 
   // ════════════════════════════════════
   // 10. COUNTER ANIMATION
