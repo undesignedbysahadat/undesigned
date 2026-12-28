@@ -701,7 +701,7 @@ body:not(.theme-fade) {
   gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
-  margin-right: auto;
+  margin-right: 0;
 }
 
 .portfolio-switch {
@@ -791,10 +791,10 @@ body:not(.theme-fade) {
 
 .nav-links {
   display: flex;
-  gap: 2px;
+  gap: 6px;
   list-style: none;
   margin-left: auto;
-  margin-right: 12px;
+  margin-right: 16px;
 }
 
 .nav-links a {
@@ -802,7 +802,7 @@ body:not(.theme-fade) {
   text-decoration: none;
   font-size: 13px;
   font-weight: 500;
-  padding: 7px 14px;
+  padding: 7px 12px;
   border-radius: 100px;
   transition: color 0.2s, background 0.2s;
   white-space: nowrap;
@@ -2517,7 +2517,7 @@ footer {
 ─────────────────────────────────────── */
 @media (max-width: 1024px) {
   .navbar.fullwidth .nav-inner {
-    padding: 14px 40px;
+    padding: 14px 28px;
   }
 
   section {

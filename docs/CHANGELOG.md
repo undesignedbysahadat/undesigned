@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-28
+- Removed Services from desktop/mobile navigation and tightened header spacing across portfolio/contact pages.
 - Fixed UnScene mobile/header layout: removed duplicate switch, added the shared hamburger menu, aligned navigation items, and moved hero content clear of the fixed navbar.
 - Confirmed `/undesigned/` as the portfolio landing page, refreshed graphic-design search metadata, and added UnScene/contact to the sitemap.
 - Replaced duplicate Design/UnScene navbar links with an animated portfolio switch in the logo area; styled UnScene label to match the Sora wordmark system.
