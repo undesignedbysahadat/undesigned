@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-28
+- Confirmed `/undesigned/` as the portfolio landing page, refreshed graphic-design search metadata, and added UnScene/contact to the sitemap.
 - Replaced duplicate Design/UnScene navbar links with an animated portfolio switch in the logo area; styled UnScene label to match the Sora wordmark system.
 - Refined current design positioning and replaced the separate UnScene visual treatment with shared section/card/typography systems plus video-specific skills and tools.
 - Matched UnScene and Contact pages to the existing UnDesigned theme, shared footer, cross-navigation, and dedicated service-aware contact flow.
