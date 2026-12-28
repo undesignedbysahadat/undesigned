@@ -626,21 +626,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // ════════════════════════════════════
-  // 15. CALENDLY PLACEHOLDER CHECK
-  // ════════════════════════════════════
-  const calendlyBtn = document.getElementById('calendlyBtn');
-  if (calendlyBtn) {
-    const link = calendlyBtn.getAttribute('href');
-    if (!link || link === 'YOUR_CALENDLY_LINK') {
-      calendlyBtn.addEventListener('click', e => {
-        e.preventDefault();
-        // Silently do nothing until link is set
-        // You can add: alert('Booking coming soon!')
-      });
-      calendlyBtn.style.opacity = '0.6';
-      calendlyBtn.title = 'Booking link coming soon';
-    }
-  }
-
 });
