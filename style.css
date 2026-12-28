@@ -728,9 +728,12 @@ body:not(.theme-fade) {
 .portfolio-switch-thumb { display: block; width: 15px; height: 15px; border-radius: 50%; background: #fff; box-shadow: 0 1px 5px #0005; transform: translateX(0); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
 .portfolio-switch.is-unscene .portfolio-switch-thumb { transform: translateX(15px); }
 .portfolio-switch-name { opacity: .52; transition: opacity .22s ease, color .22s ease; }
+.portfolio-switch-name + .portfolio-switch-name { margin-left: 5px; }
 .portfolio-switch-name.is-active { opacity: 1; color: var(--surface); }
 .portfolio-switch.is-switching .portfolio-switch-thumb { transform: translateX(15px) scale(1.08); }
 .portfolio-switch.is-unscene.is-switching .portfolio-switch-thumb { transform: translateX(0) scale(1.08); }
+.portfolio-switch { border: 1px solid var(--glass-border); background: var(--nav-island-bg); }
+.portfolio-switch:hover { border-color: var(--accent-light); }
 
 .nav-logo-img {
   height: 35px;
